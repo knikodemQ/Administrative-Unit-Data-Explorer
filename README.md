@@ -1,6 +1,6 @@
 # Administrative Unit Data Explorer
 
- Java application for processing and analyzing Polish administrative unit data.
+ Java application for processing and analyzing PL administrative unit data.
 
 ## Features
 
